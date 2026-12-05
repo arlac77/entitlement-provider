@@ -1,6 +1,6 @@
 {
   "name": "entitlement-provider",
-  "version": "2.10.51",
+  "version": "0.0.0-semantic-release",
   "publishConfig": {
     "access": "public",
     "provenance": false
@@ -45,7 +45,7 @@
     "c8": "^12.0.0",
     "got": "^16.1.0",
     "mf-hosting": "^3.2.0",
-    "npm-pkgbuild": "^22.3.16",
+    "npm-pkgbuild": "^22.3.17",
     "semantic-release": "^26.0.1"
   },
   "optionalDependencies": {
@@ -57,6 +57,10 @@
   "os": [
     "linux",
     "darwin"
+  ],
+  "cpu": [
+    "arm",
+    "arm64"
   ],
   "repository": {
     "type": "git",
